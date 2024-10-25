@@ -15,7 +15,7 @@
     "deploy": "npm run build && firebase deploy"
   },
   "dependencies": {
-    "vue": "^2.2.6",
+    "vue": "^3.5.12",
     "vue-router": "^2.3.1",
     "vueperslides": "^2.16.0"
   },
