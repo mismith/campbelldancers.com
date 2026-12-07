@@ -12,7 +12,7 @@
     "stats:generate": "webpack --profile --json --config ./build/webpack.prod.conf.js > ./build/webpack.stats.json",
     "stats:serve": "webpack-bundle-analyzer ./build/webpack.stats.json ./dist",
     "stats": "npm run stats:generate && npm run stats:serve",
-    "deploy": "npm run build && firebase deploy"
+    "deploy": "npm run build && npx -y firebase-tools@15.38.1 deploy --project firebase-mismith --config firebase.archive.json --only hosting"
   },
   "dependencies": {
     "vue": "^2.2.6",
